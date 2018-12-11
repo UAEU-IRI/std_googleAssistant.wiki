@@ -1,6 +1,8 @@
-# For windows and Mac, install GitHub desktop software, using which you can do all Git commands.
+# For windows and Mac
+install GitHub desktop software, using which you can do all Git commands.
 
-# For Raspbian, the below tips and commands are helpful:
+# For Raspbian
+the below tips and commands are helpful:
 ### Commands for pushing updates
 
 - From the directory, open a terminal and run the following commands:
