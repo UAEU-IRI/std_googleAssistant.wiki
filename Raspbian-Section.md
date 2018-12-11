@@ -15,3 +15,7 @@ sudo  htpdate -q -d -s www.raspberrypi.org
  sudo nano ~/.bashrc
 ```
 Once opend, add the command to the last line of the file. Save it with <kbd>ctrl</kbd>+<kbd>X</kbd>, press <kbd>y</kbd> (yes), then <kbd>Enter</kbd>.
+
+
+###  What is the ".bashrc" file?
+The ```bashrc``` file is a hidden file (that's why it starts with a '.') in the home directory ``` /home/pi ```. This file is a bash script (bash commands are what your write in the terminal). This script is executed by the system everytime a user opens a shell (terminal). So even if you use ```ssh```, the file will also be executed.
