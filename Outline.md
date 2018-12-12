@@ -26,6 +26,7 @@ print ("hello world!")
 ## 2- Instruction for installing Google Assistant on RPi
 - Follow [this tutorial](https://developers.google.com/assistant/sdk/guides/library/python/) on how to install Google Assistant on RPi.
 
+- Steps are shown in [this](https://www.youtube.com/playlist?list=PLOXgnIng908o4v82u68-aLhO8l3Vb8Xl5) YouTube playlist.
 
 ## 3- Learn Python:
 - Python tutorial [here](https://www.tutorialspoint.com/python/index.htm). Topics needed are:
