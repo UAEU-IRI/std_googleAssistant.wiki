@@ -61,3 +61,36 @@ Once opened, add the command to the last line of the file. Save it with <kbd>ctr
 ### 4- Extend Google Assistant capabilities by defining custom actions.
 
 ### 5- Integrate with your device.
+
+Edit the sample python script that comes with google assistant SDK. The only thing that needs to be changed is the ```process_event``` function. Example is listed below:
+
+```Python
+def process_event(event):
+    """Pretty prints events.
+
+    Prints all events that occur with two spaces between each new
+    conversation and a single space between turns of a conversation.
+
+    Args:
+        event(event.Event): The current event to process.
+    """
+    if event.type == EventType.ON_CONVERSATION_TURN_STARTED:
+        print()
+
+    print(event)
+
+    if (event.type == EventType.ON_CONVERSATION_TURN_FINISHED and
+            event.args and not event.args['with_follow_on_turn']):
+        print()
+    if event.type == EventType.ON_DEVICE_ACTION:
+        for command, params in event.actions:
+            if command=='pick'and params['cube_color']=="BLACK":
+                msg.data="74"
+                pub.publish(msg)
+            if command=='pick'and params['cube_color']=="RED":
+                msg.data="113"
+                pub.publish(msg)
+            if command=='pick'and params['cube_color']=="BLUE":
+                msg.data="107"
+                pub.publish(msg)       
+```
