@@ -94,3 +94,99 @@ def process_event(event):
                 msg.data="107"
                 pub.publish(msg)       
 ```
+
+The ```actions.json``` file associated with it is:
+ 
+```json
+
+{
+    "manifest": {
+        "displayName": "IRI Voice Assistant",
+        "invocationName": "Voice Assistant",
+        "category": "PRODUCTIVITY"
+    },
+    "actions": [
+        {
+            "name": "pickCube",
+            "availability": {
+                "deviceClasses": [
+                    {
+                        "assistantSdkDevice": {}
+                    }
+                ]
+            },
+            "intent": {
+                "name": "pick Cube",
+                "parameters": [
+                    {
+                        "name": "cube_color",
+                        "type": "Color"
+                    }
+                ],
+                "trigger": {
+                    "queryPatterns": [
+                        "pick ($Color:cube_color)? cube",
+                        "pic ($Color:cube_color)? cube",
+                        "choose ($Color:cube_color)? cube",
+                        "pick ($Color:cube_color)? tube",
+                        "pic ($Color:cube_color)? tube",
+                        "choose ($Color:cube_color)? tube"
+                    ]
+                }
+            },
+            "fulfillment": {
+                "staticFulfillment": {
+                    "templatedResponse": {
+                        "items": [
+                            {
+                                "simpleResponse": {
+                                    "textToSpeech": "picking $cube_color cube"
+                                }
+                            },
+                            {
+                                "deviceExecution": {
+                                    "command": "pick",
+                                    "params": {
+                                        "cube_color": "$cube_color"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    ],
+    "types": [
+        {
+            "name": "$Color",
+            "entities": [
+                {
+                    "key": "RED",
+                    "synonyms": [
+                        "red"
+                    ]
+                },
+                {
+                    "key": "BLUE",
+                    "synonyms": [
+                        "blue"
+                    ]
+                },
+                {
+                    "key": "Yellow",
+                    "synonyms": [
+                        "yellow"
+                    ]
+                },
+                {
+                    "key": "BLACK",
+                    "synonyms": [
+                        "black"
+                    ]
+                }                
+            ]
+        }
+    ]
+}
+```
