@@ -1,0 +1,2 @@
+- Idea 1: Memory Sequence 
+- Idea 2: Rock Paper Scissor 
