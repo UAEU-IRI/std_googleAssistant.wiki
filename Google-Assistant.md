@@ -190,3 +190,8 @@ The ```actions.json``` file associated with it is:
     ]
 }
 ```
+
+# launch command:
+```
+python hotword.py --project-id social-arm-69980 --device-model-id social-arm-69980-my-social-arm-9xnl96
+```
