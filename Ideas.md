@@ -1,2 +1,4 @@
 - Idea 1: Memory Sequence 
 - Idea 2: Rock Paper Scissor 
+- Idea 3: Whenever a conversation is started, the hand wakes up. For example, it fully extends all fingers, or the wrist rotates 5 degrees clock wise and -5 degrees counter clockwise and back to zero degree (shake wrist).
+- Idea 4: Whenever google assistant finishes response (finish response event is called), the hand relaxes fingers. Example: fingers close 10% (just a little).
